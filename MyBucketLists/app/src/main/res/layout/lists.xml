@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    android:background="#1b1b1b"
+    app:cardCornerRadius="8dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="600dp"
+        android:background="@drawable/background_card">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_view_project_icon_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp">
+
+            <ImageView
+                android:id="@+id/image_view_project_icon"
+                android:layout_width="360dp"
+                android:layout_height="500dp"
+                android:scaleType="centerCrop"
+                tools:src="@drawable/things_to_do" />
+
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:id="@+id/text_view_project_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_view_project_icon_container"
+            android:fontFamily="sans-serif-medium"
+            android:textAlignment="center"
+            android:textColor="#2600FF"
+            android:textSize="18sp"
+            tools:text="The To Do Title" />
+
+        <TextView
+            android:id="@+id/text_view_project_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/text_view_project_title"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-light"
+            android:textAlignment="center"
+            android:textColor="#888888"
+            android:textSize="14sp"
+            tools:text="This will description" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
